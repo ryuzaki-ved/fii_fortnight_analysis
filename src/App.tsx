@@ -95,11 +95,11 @@ function App() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-slate-100">
       {/* Tailwind Test Block */}
-      <div className="fixed top-4 right-4 z-50">
+      {/* <div className="fixed top-4 right-4 z-50">
         <div className="bg-gradient-to-r from-blue-500 to-green-400 text-white px-6 py-3 rounded-xl shadow-lg font-bold text-lg animate-pulse">
           Tailwind UI Active
         </div>
-      </div>
+      </div> */}
 
       {/* Header */}
       <header className="bg-white shadow-lg border-b border-blue-200">
